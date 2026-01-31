@@ -1,6 +1,7 @@
 # Rock Paper Scissors – Python (Learning Project)
 
 This is a simple Rock–Paper–Scissors game implemented in Python.
+This project is intentionally kept simple as a learning exercise.
 
 ## Description
 The game allows the user to play Rock–Paper–Scissors against the computer via the command line.
@@ -14,6 +15,9 @@ This project was created during my early Python learning phase to practice:
 - Handling user input and validation
 - Implementing conditional logic (`if / elif / else`)
 - Separating game logic from output representation
+
+## Technologies
+- Python
 
 ## How to Run
 1. Make sure Python is installed on your system.
